@@ -1,0 +1,7 @@
+Projet : Fiche d'information étudiant IFRI
+Cours  : Programmation graphique évènementielle et Java entreprise
+Auteur : AGOSSOU Jesugnon Divin - Génie Logiciel
+
+Prérequis   : JDK 11 ou plus
+Compilation : javac -encoding UTF-8 FicheEtudiantIFRI.java
+Lancement   : java FicheEtudiantIFRI
